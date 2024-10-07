@@ -3,6 +3,19 @@
 <br/>
 <br/>
 
+## Library
+
+| 라이브러리  | 버전   |
+|-------------|--------|
+| typescript       | ^5.5.3 | 
+| React       | ^18.3.1 | 
+| Json server       | ^1.0.0-beta.3 | 
+| tailwindcss      | ^3.4.13 | 
+| vite      | ^5.4.1 | 
+
+<br/>
+<br/>
+
 ## project branch
 
 - main
@@ -16,7 +29,7 @@
 
 **feat/~**
 
-- 각종 기능을 개발하는 브랜치.
+- 각종 기능 구현 브랜치.
 
 <br/>
 <br/>
