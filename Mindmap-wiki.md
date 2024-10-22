@@ -9,7 +9,7 @@
 |-------------|--------|
 | typescript       | ^5.5.3 | 
 | React       | ^18.3.1 | 
-| Json server       | ^1.0.0-beta.3 | 
+| json server       | ^1.0.0-beta.3 | 
 | tailwindcss      | ^3.4.13 | 
 | vite      | ^5.4.1 | 
 
@@ -38,8 +38,12 @@
 
 **feat/create-mindmap**
 
-- 루트노드.
-- 루트노드 여부에 따라 RootNode컴포넌트 h1 태그 값 변경.
-- 루트노드 h1 클릭시 주제 변경 event 설정.
+- ~~루트노드 컴포넌트 생성.~~ 
+- ~~루트노드 여부에 따라 RootNode컴포넌트 h1 태그 텍스트 변경.~~
+- ~~루트노드 h1 클릭시 주제 변경 event 설정.~~
+- ~~json server useEffect 연결.~~
+- 데이터 설정.
 - 레이아웃 설정.
 - 글로벌 스타일.
+
+***
