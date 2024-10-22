@@ -46,5 +46,6 @@
 - 데이터 설정.
     - db.json에서 roots와 nodes endpoints를 나눠야 할까??
     - endpoints를 세분화하면 요청/응답이 간편할 것 같고, 한 곳에서 관리하면(nodes) style 적용이 쉬울 것 같다.
+- main tag clickEvent 설정 -> toggle state false
 - 레이아웃 설정.
 - 글로벌 스타일.
