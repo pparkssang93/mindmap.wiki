@@ -34,7 +34,7 @@
 <br/>
 <br/>
 
-## feat task
+## feat branch 
 
 **feat/create-mindmap**
 
@@ -47,7 +47,12 @@
     - db.json에서 roots와 nodes endpoints를 나눠야 할까??
     - endpoints를 세분화하면 요청/응답이 간편할 것 같고, 한 곳에서 관리하면(nodes) style 적용이 쉬울 것 같다.
 - ~~close btn 생성 -> toggle state false~~
-- popup menu.
-    - popup menu에서 타이틀 설정 및 다양한 기능 추가 예정.
 - 레이아웃 설정.
 - 글로벌 스타일.
+
+<br/>
+
+**feat/popup**
+
+- popup menu.
+    - popup menu에서 타이틀 설정 및 다양한 기능 추가 예정.
