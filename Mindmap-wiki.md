@@ -40,9 +40,9 @@
 
 - ~~루트노드 컴포넌트 생성.~~ 
 - ~~루트노드 여부에 따라 RootNode컴포넌트 h1 태그 텍스트 변경.~~
-- ~~루트노드 h1 클릭시 주제 변경 event 설정.~~ 삭제.
+- ~~루트노드 h1 클릭시 주제 변경 event 설정.~~ 삭제 ❌.
 - ~~json server useEffect 연결.~~
-- ~~setTitle 상태 값에 따라 node 버튼 생성.~~ 삭제.
+- ~~setTitle 상태 값에 따라 node 버튼 생성.~~ 삭제 ❌.
 - 데이터 설정.
     - db.json에서 roots와 nodes endpoints를 나눠야 할까??
     - endpoints를 세분화하면 요청/응답이 간편할 것 같고, 한 곳에서 관리하면(nodes) style 적용이 쉬울 것 같다.
@@ -56,5 +56,8 @@
 
 - popup menu.
     - popup menu node input.
+    - 노드 추가 기능.
+    - ~~RootNode 타이틀 변경 기능.~~
 - popup click event.
+    - ~~메뉴 on/off~~
 - 공용 custom hook.
