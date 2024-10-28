@@ -55,8 +55,8 @@
 **feat/popup**
 
 - popup menu.
-    - popup menu node input.
-    - 노드 추가 기능.
+    - ~~popup menu node input.~~
+    - ~~노드 추가 버튼.~~
     - ~~RootNode 타이틀 변경 기능.~~
 - popup click event.
     - ~~메뉴 on/off~~
